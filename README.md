@@ -24,16 +24,18 @@ Before that, I sold **identity verification, KYC/KYB and fraud prevention** to b
 `LLM APIs` · `AI agents` · `Workflow automation` · `REST APIs & SDK integration` · `Data integration` · `Claude` · `HubSpot` · `Salesforce` · `Airtable` · `Linear`
 
 ## 🎯 What I'm looking for
-**Remote sales (AE / SDR / BDR) or AI strategy roles** at AI, workflow and automation, and open-source startups, especially **overseas companies expanding into the US**. I've been the first US sales hire before, and I can sell and understand the product well enough to talk to engineers.
+**Remote sales (AE / SDR / BDR), sales leadership, or AI strategy roles** at AI, workflow and automation startups, especially **overseas companies expanding into the US**. I've been the first US sales hire before, and I can sell and understand the product well enough to talk to engineers.
 
 📬 Best way to reach me: [LinkedIn](https://www.linkedin.com/in/mtounkara/)
 
 ## 🧭 Background
-- **Heka Global:** Founding Enterprise Account Executive (2026)
-- **Prove:** Enterprise Strategy; Strategic Growth (2024 – 2026)
-- **Tounkara Group LLC:** Founder & CEO (2025 – present)
-- **BMW Group:** Sales Executive (2021 – 2024)
-- **Penn State** B.S. Business Administration · **Harvard Extension School** ALB (in progress)
+- **Tounkara Group LLC:** Founder & CEO (Dec 2025 – present)
+- **Heka Global:** Founding Enterprise Account Executive (Apr 2026 – Aug 2026)
+- **Prove:** Enterprise Strategy; Strategic Growth (Aug 2024 – Apr 2026)
+- **BMW Group:** Sales Executive, promoted from Sales Representative and Software Trainer (Sep 2021 – Aug 2024)
+
+## 🎓 Education
+- **Pennsylvania State University:** Coursework; Philosophy Club (2017 – 2021)
 
 ## 🌲 Off the keyboard
 Hiking, snowboarding, fitness, cooking, and anything outdoors.
